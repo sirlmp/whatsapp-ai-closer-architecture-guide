@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "123456789012345",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550199999",
+              "phone_number_id": "987654321098765"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Test Buyer"
+                },
+                "wa_id": "971500000123"
+              }
+            ],
+            "messages": [
+              {
+                "from": "971500000123",
+                "id": "wamid.HBgMOTcxNTAwMDAwMTIzFQIAERgS",
+                "timestamp": "1764480000",
+                "text": {
+                  "body": "Hi, what is the price and do you have slots tomorrow evening?"
+                },
+                "type": "text"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
